@@ -1,0 +1,196 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "email": "admin@example.com",
+      "password": "$2a$10$xeaW3bRsiPfR/XhzHqAGaeuOHXKymH1YTMgI/MeuNr5ttfuRleT4C",
+      "name": "Alex Mercer",
+      "isAdmin": true
+    },
+    {
+      "id": "usr_cust1",
+      "email": "customer@example.com",
+      "password": "$2a$10$Sx29UXviis6EZhv1RjWkj.DPOQmfvw7GEnVwizv/sE1TlPN355iNO",
+      "name": "Jane Doe",
+      "isAdmin": false
+    }
+  ],
+  "products": [
+    {
+      "id": "prd_1",
+      "name": "Sleek Oak Lounge Chair",
+      "price": 340,
+      "description": "Crafted from sustainably sourced solid oak and upholstered in premium wool-blend boucle. Features an ergonomic form that merges mid-century aesthetics with modern seating comfort. Perfect as an accent piece in minimalist living rooms.",
+      "category": "Furniture",
+      "image": "/images/oak-chair.png",
+      "stock": 8,
+      "rating": 4.9,
+      "featured": true
+    },
+    {
+      "id": "prd_2",
+      "name": "Matte Ceramic Vase",
+      "price": 65,
+      "description": "A striking sculptural vase with a textured matte chalk-white finish. Individually hand-thrown, its organic silhouette captures light softly, making it beautiful either filled with simple dried botanicals or displayed as a standalone piece.",
+      "category": "Ceramics",
+      "image": "/images/ceramic-vase.png",
+      "stock": 15,
+      "rating": 4.7,
+      "featured": true
+    },
+    {
+      "id": "prd_3",
+      "name": "Brass & Frosted Glass Lamp",
+      "price": 145,
+      "description": "A minimalist table lamp featuring a solid brushed brass cylinder base and a hand-blown frosted glass sphere. Casts a warm, diffuse, glare-free light ideal for bedside tables or credenzas. Includes an elegant inline dimmer.",
+      "category": "Lighting",
+      "image": "/images/brass-lamp.png",
+      "stock": 10,
+      "rating": 4.8,
+      "featured": true
+    },
+    {
+      "id": "prd_4",
+      "name": "Concrete Desk Organizer",
+      "price": 48,
+      "description": "Cast from architectural-grade light concrete, this desk tray features geometric slots for holding a pen, tablet, notebook, and stationery items. Non-slip cork pads on the bottom protect your desktop from scratches.",
+      "category": "Accessories",
+      "image": "/images/desk-organizer.png",
+      "stock": 19,
+      "rating": 4.5,
+      "featured": false
+    },
+    {
+      "id": "prd_5",
+      "name": "Organic Linen Throw Blanket",
+      "price": 89,
+      "description": "Woven from 100% Belgian flax linen and pre-washed for exceptional softness. Features raw fringed edges and a textured, breathable weave that provides comfort in any season. Colored in a subtle, natural oatmeal tone.",
+      "category": "Textiles",
+      "image": "/images/linen-throw.png",
+      "stock": 11,
+      "rating": 4.6,
+      "featured": false
+    },
+    {
+      "id": "prd_6",
+      "name": "Glass Carafe with Oak Stopper",
+      "price": 55,
+      "description": "A hand-blown borosilicate glass carafe featuring a clean dripless pouring neck and a turned solid oak wooden spherical stopper. Comes with matching tumblers, this piece is both a sculptural ornament and an everyday functional item.",
+      "category": "Kitchenware",
+      "image": "/images/glass-carafe.png",
+      "stock": 17,
+      "rating": 4.9,
+      "featured": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_mqmmcbxr",
+      "userId": "usr_cust1",
+      "userName": "Jane Doe",
+      "userEmail": "customer@example.com",
+      "items": [
+        {
+          "productId": "prd_6",
+          "name": "Glass Carafe with Oak Stopper",
+          "price": 55,
+          "quantity": 1,
+          "image": "/images/glass-carafe.png",
+          "stock": 18
+        },
+        {
+          "productId": "prd_5",
+          "name": "Organic Linen Throw Blanket",
+          "price": 89,
+          "quantity": 1,
+          "image": "/images/linen-throw.png",
+          "stock": 12
+        },
+        {
+          "productId": "prd_4",
+          "name": "Concrete Desk Organizer",
+          "price": 48,
+          "quantity": 1,
+          "image": "/images/desk-organizer.png",
+          "stock": 20
+        }
+      ],
+      "subtotal": 192,
+      "shipping": 0,
+      "total": 192,
+      "status": "Processing",
+      "shippingAddress": {
+        "name": "Jane Doe",
+        "email": "customer@example.com",
+        "address": "VJHV J",
+        "city": "BJK BL, N,",
+        "zipCode": "2232123",
+        "country": "N, , , M"
+      },
+      "createdAt": "2026-06-20T17:15:33.617Z"
+    },
+    {
+      "id": "ord_1",
+      "userId": "usr_cust1",
+      "userName": "Jane Doe",
+      "userEmail": "customer@example.com",
+      "items": [
+        {
+          "productId": "prd_2",
+          "name": "Matte Ceramic Vase",
+          "price": 65,
+          "quantity": 1,
+          "image": "/images/ceramic-vase.png"
+        },
+        {
+          "productId": "prd_4",
+          "name": "Concrete Desk Organizer",
+          "price": 48,
+          "quantity": 2,
+          "image": "/images/desk-organizer.png"
+        }
+      ],
+      "subtotal": 161,
+      "shipping": 15,
+      "total": 176,
+      "status": "Delivered",
+      "shippingAddress": {
+        "name": "Jane Doe",
+        "email": "customer@example.com",
+        "address": "123 Minimalist Way",
+        "city": "Copenhagen",
+        "zipCode": "1000",
+        "country": "Denmark"
+      },
+      "createdAt": "2026-06-18T10:30:00.000Z"
+    },
+    {
+      "id": "ord_2",
+      "userId": "usr_cust1",
+      "userName": "Jane Doe",
+      "userEmail": "customer@example.com",
+      "items": [
+        {
+          "productId": "prd_1",
+          "name": "Sleek Oak Lounge Chair",
+          "price": 340,
+          "quantity": 1,
+          "image": "/images/oak-chair.png"
+        }
+      ],
+      "subtotal": 340,
+      "shipping": 0,
+      "total": 340,
+      "status": "Processing",
+      "shippingAddress": {
+        "name": "Jane Doe",
+        "email": "customer@example.com",
+        "address": "123 Minimalist Way",
+        "city": "Copenhagen",
+        "zipCode": "1000",
+        "country": "Denmark"
+      },
+      "createdAt": "2026-06-19T14:45:00.000Z"
+    }
+  ]
+}
